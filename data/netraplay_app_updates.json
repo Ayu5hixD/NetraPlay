@@ -1,10 +1,67 @@
 [
   {
-    "version": "4.0.2 (Latest)",
-    "date": "October 20, 2026",
+    "version": "4.1.1 (Latest)",
+    "date": "December 14, 2026",
     "icon": "fa-rocket",
     "color": "bg-primary-500",
     "ring": "ring-primary-500/10",
+    "downloadUrl": [
+      {
+        "arm64-v8a": "https://github.com/netracore/NetraPlay/releases/download/v4.1.1/netraplay.4.1.1-arm64-v8a-release.apk",
+        "armeabi-v7a": "https://github.com/netracore/NetraPlay/releases/download/v4.1.1/netraplay.4.1.1-armeabi-v7a-release.apk",
+        "universal": "https://github.com/netracore/NetraPlay/releases/download/v4.1.1/netraplay.4.1.1-universal-release.apk"
+      }
+    ],
+    "desktopDownloadUrl": [
+      {
+        "windows-x64": "https://github.com/netracore/NetraPlay/releases/download/v4.1.1/netraplay.4.1.1-win-release.exe"
+      }
+    ],
+    "changelog": [
+      {
+        "type": "NEW",
+        "text": "Added cross-platform Personal Media Server for LAN streaming, QR pairing, and resume sync across Mobile, TV, and Desktop."
+      },
+      {
+        "type": "NEW",
+        "text": "Added TMDB movie/series details, Top Cast strip, and embedded YouTube trailers on Mobile and Desktop."
+      },
+      {
+        "type": "NEW",
+        "text": "Added smooth splash-to-home logo intro, dedicated Desktop/Mobile feature tours, and up to 32x scan speed on Android."
+      },
+      {
+        "type": "IMPROVE",
+        "text": "Redesigned update modal with live download speed/ETA telemetry and streamlined playback settings across Mobile and TV."
+      },
+      {
+        "type": "IMPROVE",
+        "text": "Upgraded EPG guide matching, case-insensitive XMLTV parsing, M3U header EPG detection, and Windows Shaka ClearKey/header playback."
+      },
+      {
+        "type": "IMPROVE",
+        "text": "Enhanced Netra Share with trusted device keys, QR scanner improvements, chunked resume verification, and glassmorphic UI controls."
+      },
+      {
+        "type": "FIX",
+        "text": "Fixed Android TV cold-start detection, D-pad remote focus trapping, desktop fullscreen exit/hotkeys, and Watch Party 10-minute host reclaim."
+      },
+      {
+        "type": "FIX",
+        "text": "Resolved IPTV header leaks, Android live auto-reconnect, pause/PiP resume persistence, and CineVood/MoviesDrive scrapers."
+      },
+      {
+        "type": "SECURITY",
+        "text": "Enforced strict TLS, SHA-256 update package verification, LocalHeaderProxy SSRF guards, and Watch Party database permission checks."
+      }
+    ]
+  },
+  {
+    "version": "4.0.2",
+    "date": "October 20, 2026",
+    "icon": "fa-tree",
+    "color": "bg-gray-500",
+    "ring": "ring-gray-500/10",
     "downloadUrl": [
       {
         "arm64-v8a": "https://github.com/netracore/NetraPlay/releases/download/v4.0.2/netraplay.4.0.2-arm64-v8a-release.apk",
