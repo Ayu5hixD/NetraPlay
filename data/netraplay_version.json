@@ -1,65 +1,73 @@
 {
-  "latestVersion": "4.0.2",
-  "latestBuildNumber": 2049,
+  "latestVersion": "4.1.1",
+  "latestBuildNumber": 2052,
   "forceUpdate": true,
-  "releaseDate": "20 Oct 2026",
+  "releaseDate": "14 Dec 2026",
   "releaseNotes": "Thank you for being part of the NetraPlay journey! We're continuously improving your entertainment experience with new features, enhancements, and fixes.\n\nTeam Netra",
   "changelog": [
     {
       "type": "NEW",
-      "text": "Added 4x, 8x, and 16x scan speeds with swipe gestures and auto-mute."
+      "text": "Added cross-platform Personal Media Server for LAN streaming, QR pairing, and resume sync across Mobile, TV, and Desktop."
+    },
+    {
+      "type": "NEW",
+      "text": "Added TMDB movie/series details, Top Cast strip, and embedded YouTube trailers on Mobile and Desktop."
+    },
+    {
+      "type": "NEW",
+      "text": "Added smooth splash-to-home logo intro, dedicated Desktop/Mobile feature tours, and up to 32x scan speed on Android."
     },
     {
       "type": "IMPROVE",
-      "text": "Improved cross-platform sidebar navigation and stepped remote controls."
+      "text": "Redesigned update modal with live download speed/ETA telemetry and streamlined playback settings across Mobile and TV."
     },
     {
       "type": "IMPROVE",
-      "text": "Moved M3U and XMLTV parsing to background isolates for smoother UI."
+      "text": "Upgraded EPG guide matching, case-insensitive XMLTV parsing, M3U header EPG detection, and Windows Shaka ClearKey/header playback."
     },
     {
       "type": "IMPROVE",
-      "text": "Redesigned IPTV channel drawer with frosted glass and better focus states."
+      "text": "Enhanced Netra Share with trusted device keys, QR scanner improvements, chunked resume verification, and glassmorphic UI controls."
     },
     {
-      "type": "IMPROVE",
-      "text": "Preserved HTTP headers during channel switching and locked playback to live."
+      "type": "FIX",
+      "text": "Fixed Android TV cold-start detection, D-pad remote focus trapping, desktop fullscreen exit/hotkeys, and Watch Party 10-minute host reclaim."
     },
     {
-      "type": "IMPROVE",
-      "text": "Added disguised HLS segment detection and MPEG-TS sync-byte detection on desktop."
+      "type": "FIX",
+      "text": "Resolved IPTV header leaks, Android live auto-reconnect, pause/PiP resume persistence, and CineVood/MoviesDrive scrapers."
     },
     {
-      "type": "REFACTOR",
-      "text": "Removed torrent streaming and libtorrent dependencies."
+      "type": "SECURITY",
+      "text": "Enforced strict TLS, SHA-256 update package verification, LocalHeaderProxy SSRF guards, and Watch Party database permission checks."
     }
   ],
-  "updateUrl": "https://netraplay.vercel.app/download",  
+  "updateUrl": "https://netraplay.vercel.app/download",
   "checksums": {
-    "x86_64": "",
-    "arm64-v8a": "",
-    "armeabi-v7a": "",
-    "universal": "",
-    "windows-x64": ""
+    "x86_64": "e4da6c022ae5bf21fcc47eb501a932ed8c3b59a5d3e350ed77d2e5d6b11f22f6",
+    "arm64-v8a": "c9270c450f09cbe3275c1420a8988621127f30f48abe4ce1853415364a68af2f",
+    "armeabi-v7a": "b2a693b9fafb29a2f4b1ca3a6ee16327747d87c9667f19f34b170979af269d3a",
+    "universal": "649bdee51b4dfdfebc88fcb15afce4f3bf19059095bc3bc0baf4f36d75f82a00",
+    "windows-x64": "b2db9c708c4225b93ceaeb6501e4f2d941d307429489cb55d92169bb0adad20b"
   },
   "fileSizes": {
-    "x86_64": 0,
-    "arm64-v8a": 0,
-    "armeabi-v7a": 0,
-    "universal": 0,
-    "windows-x64": 0
+    "x86_64": 100607225,
+    "arm64-v8a": 89908505,
+    "armeabi-v7a": 79994773,
+    "universal": 240252239,
+    "windows-x64": 40113376
   },
   "downloadUrl": [
     {
-      "x86_64": "https://github.com/netracore/NetraPlay/releases/download/v4.0.2/netraplay.4.0.2-x86_64-release.apk",
-      "arm64-v8a": "https://github.com/netracore/NetraPlay/releases/download/v4.0.2/netraplay.4.0.2-arm64-v8a-release.apk",
-      "armeabi-v7a": "https://github.com/netracore/NetraPlay/releases/download/v4.0.2/netraplay.4.0.2-armeabi-v7a-release.apk",
-      "universal": "https://github.com/netracore/NetraPlay/releases/download/v4.0.2/netraplay.4.0.2-universal-release.apk"
+      "x86_64": "https://github.com/netracore/NetraPlay/releases/download/v4.1.1/netraplay.4.1.1-x86_64-release.apk",
+      "arm64-v8a": "https://github.com/netracore/NetraPlay/releases/download/v4.1.1/netraplay.4.1.1-arm64-v8a-release.apk",
+      "armeabi-v7a": "https://github.com/netracore/NetraPlay/releases/download/v4.1.1/netraplay.4.1.1-armeabi-v7a-release.apk",
+      "universal": "https://github.com/netracore/NetraPlay/releases/download/v4.1.1/netraplay.4.1.1-universal-release.apk"
     }
   ],
   "desktopDownloadUrl": [
     {
-      "windows-x64": "https://github.com/netracore/NetraPlay/releases/download/v4.0.2/netraplay.4.0.2-win-release.exe"
+      "windows-x64": "https://github.com/netracore/NetraPlay/releases/download/v4.1.1/netraplay.4.1.1-win-release.exe"
     }
   ],
   "lockApp": false,
